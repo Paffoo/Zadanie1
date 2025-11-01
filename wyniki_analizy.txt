@@ -1,0 +1,5 @@
+() Wyniki analizy produktów ()
+- Średnia cena: 361.96
+- Suma wartości magazynu: 111685.65
+- Cena minimalna: 3.0
+- Cena maksymalna: 3999.0

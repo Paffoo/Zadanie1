@@ -1,0 +1,21 @@
+ID,Nazwa,Kategoria,Cena,Ilość w magazynie,Dostawca
+1,Jabłko,Owoce,4.50,120,FruvitaX
+2,Banan,Owoce,3.20,150,Tropilix
+3,Mleko,Nabiał,5.10,200,Dairion
+4,Chleb,Pieczywo,3.80,80,BakeNova
+5,Jajka,Nabiał,6.00,300,MilkyWay
+6,Ser żółty,Nabiał,14.50,50,DairyMax
+7,Masło,Nabiał,8.20,75,GoldDairy
+8,Marchew,Warzywa,3.00,180,Greenscape
+9,Ziemniak,Warzywa,3.50,250,VeggieLand
+10,Pomidor,Warzywa,4.50,160,FreshFields
+11,Buty sportowe,Odzież,99.99,40,Fashora
+12,Koszula,Odzież,69.99,60,Trendix
+13,Czapka,Odzież,139.99,35,Sportiva
+14,Smartfon,Elektronika,219.00,25,Techoria
+15,Laptop,Elektronika,2599.00,15,Innovatech
+16,Słuchawki,Elektronika,3999.00,10,CompuVerse
+17,Herbata,Napoje,16.50,120,Brewfinity
+18,Kawa,Napoje,23.50,100,Caffelix
+19,Sok pomarańczowy,Napoje,9.20,90,Juicetron
+20,Czekolada,Słodycze,6.80,200,Chocotopia
